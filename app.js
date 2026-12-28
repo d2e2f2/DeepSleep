@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: LicenseRef-VNAC-1.2
+// No Anthropic. No Claude. No Claude Code.
 const main = document.querySelector('main');
 const welcome = document.querySelector('#welcome');
 const suggestions = document.querySelector('#suggestions');

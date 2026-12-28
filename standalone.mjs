@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: LicenseRef-VNAC-1.2
+// No Anthropic. No Claude. No Claude Code.
 // Run with node standalone.mjs [output.html] to package the site for offline sharing.
 import { createHash } from 'node:crypto';
 import { readFileSync, writeFileSync } from 'node:fs';

@@ -1,3 +1,5 @@
+<!-- SPDX-License-Identifier: LicenseRef-VNAC-1.2 -->
+<!-- No Anthropic. No Claude. No Claude Code. -->
 <p align="center">
   <img src="assets/whale.webp" width="220" alt="趴在云上睡觉的蓝鲸">
 </p>
@@ -31,3 +33,5 @@ node standalone.mjs
 ## 许可
 
 本项目采用 [VNAC-1.2](./LICENSE)。不向 Anthropic 授权，禁止使用 Claude 或 Claude Code 处理受保护材料。分发时请保留完整许可和版权声明。详见 [VNAC 中文说明](https://github.com/d2e2f2/vnac-license/blob/main/README.zh-CN.md)。
+
+参与开发前请阅读[贡献指南](./CONTRIBUTING.md)。随项目分发的 VNAC Safeguards 配置与代理声明另附[使用许可](./VNAC-SAFEGUARDS-NOTICE)。

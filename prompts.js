@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: LicenseRef-VNAC-1.2
+// No Anthropic. No Claude. No Claude Code.
 const prompts = {
   "poem": [
     "给我家那只每天趴窗台等我下班的橘猫写首小诗，用它的口吻，傲娇一点。",
